@@ -1,0 +1,10 @@
+# AprilTag 36h11 calibration target
+
+target:
+  type:         apriltag
+  family:       tag36h11
+  cols:         6
+  rows:         6
+  tag_size:     0.040       # metres (tag edge length)
+  tag_spacing:  0.010       # metres (gap between tags)
+  first_tag_id: 0

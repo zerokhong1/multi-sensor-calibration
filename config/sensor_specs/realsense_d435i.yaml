@@ -1,0 +1,28 @@
+# Intel RealSense D435i — nominal sensor specifications
+# (calibrate per-unit with this pipeline)
+
+camera:
+  model:        D435i
+  type:         rgbd
+  color:
+    width:  1920
+    height: 1080
+    fps:    30
+    topic:  /camera/color/image_raw
+  depth:
+    width:  1280
+    height: 720
+    fps:    30
+    topic:  /camera/depth/image_rect_raw
+  imu:
+    accel_rate:  400   # Hz
+    gyro_rate:   400   # Hz
+    topic:       /camera/imu
+
+# Nominal (uncalibrated) intrinsics — replace with calibrated values
+nominal_intrinsics:
+  fx: 1380.0
+  fy: 1380.0
+  cx: 960.0
+  cy: 540.0
+  D:  [-0.055, 0.061, 0.0, 0.0, -0.019]

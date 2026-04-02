@@ -1,0 +1,15 @@
+# Checkerboard calibration target — 9×6 inner corners
+
+target:
+  type:         checkerboard
+  cols:         9          # inner corners along width
+  rows:         6          # inner corners along height
+  square_size:  0.025      # metres (25 mm)
+  board_width:  0.250      # metres (total board width for reference)
+  board_height: 0.175      # metres
+
+print_instructions: |
+  Print at 100% scale (no fit-to-page).
+  Verify one square = 25 mm after printing.
+  Mount on rigid flat surface (aluminium or thick foam-board).
+  Avoid laminate reflections — matte paper preferred.

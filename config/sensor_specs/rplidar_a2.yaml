@@ -1,0 +1,12 @@
+# RPLiDAR A2 M12 specifications
+
+lidar:
+  model:         RPLiDAR A2
+  type:          2D
+  scan_rate:     10        # Hz
+  sample_rate:   8000      # samples/s
+  range_min:     0.15      # m
+  range_max:     12.0      # m
+  range_resolution: 0.005  # m
+  angular_resolution: 0.45 # degrees
+  topic:         /lidar/scan

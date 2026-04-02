@@ -1,0 +1,32 @@
+# Multi-Sensor Calibration Pipeline — Default Parameters
+
+calibration:
+  # Checkerboard target defaults
+  pattern_type:  checkerboard       # checkerboard | apriltag | circles
+  pattern_size:  [9, 6]             # [cols, rows] inner corners
+  square_size:   0.025              # metres
+
+  # Quality thresholds
+  min_images:        15
+  min_quality:       0.30           # detection quality gate (0–1)
+  max_rms_camera:    0.50           # px — warn above this
+  max_rms_stereo:    0.50           # px
+  max_error_camera_lidar: 0.02      # m  — 2 cm
+  max_rot_hand_eye:  1.0            # deg
+  max_trans_hand_eye: 0.005         # m  — 5 mm
+
+  # Optimisation
+  optimizer:         lm             # lm | trf | dogbox
+  max_iterations:    200
+
+  # IMU
+  imu_sample_rate:   200            # Hz
+
+output:
+  formats:
+    - ros2_camera_info
+    - orbslam3
+    - kalibr_camchain
+    - vins
+  generate_report:   true
+  visualize:         false
